@@ -17,8 +17,8 @@ if __name__ == "__main__":
     try:
         from waitress import serve
 
-        print(f"HITDS serving on http://{host}:{port}  (waitress, 8 threads)")
-        serve(app, host=host, port=port, threads=8)
+        print(f"HITDS serving on http://{host}:{port}  (waitress, 2 threads)")
+        serve(app, host=host, port=port, threads=2)
     except ImportError:
         print("waitress not installed - falling back to the Flask development server")
         app.run(host=host, port=port, threaded=True)
